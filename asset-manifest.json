@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/kidsWellness/static/css/main.1eab8dc2.css",
+    "main.js": "/kidsWellness/static/js/main.793360ef.js",
+    "static/media/2.png": "/kidsWellness/static/media/2.ca08327e95b2134125ed.png",
+    "static/media/1.png": "/kidsWellness/static/media/1.7a7b80b6a397a666234d.png",
+    "static/media/3.png": "/kidsWellness/static/media/3.097f11b9449c8273218c.png",
+    "index.html": "/kidsWellness/index.html",
+    "main.1eab8dc2.css.map": "/kidsWellness/static/css/main.1eab8dc2.css.map",
+    "main.793360ef.js.map": "/kidsWellness/static/js/main.793360ef.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.1eab8dc2.css",
+    "static/js/main.793360ef.js"
+  ]
+}
